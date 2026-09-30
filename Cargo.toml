@@ -1,0 +1,19 @@
+[package]
+name = "ordbuf"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Ordered maps and sets backed by differential sorted arrays"
+license = "MIT"
+
+[dev-dependencies]
+md5 = "0.8"
+
+[[bench]]
+name = "collections"
+path = "benches/collections/main.rs"
+harness = false
+test = false
+
+[profile.bench]
+debug = "line-tables-only"
